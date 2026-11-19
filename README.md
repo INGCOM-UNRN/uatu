@@ -153,3 +153,7 @@ o, si se define `UATU_TOOLS_DIR=../uatu-tools`, un clon local vía
 
 Para probar la extensión en VS Code: abrir `extension/` y ejecutar
 *Run Extension* (F5), o instalar el VSIX generado por `npm run package`.
+
+## Contacto
+
+Martín René Vilugrón - mrvilugron@unrn.edu.ar - Ingeniería en Computación UNRN Andina
