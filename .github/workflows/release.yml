@@ -2,7 +2,7 @@ name: Release
 
 # Publica la extensión como asset de un GitHub Release al empujar un tag vX.Y.Z.
 # Para instalar la última versión en los laboratorios:
-#   https://github.com/INGCOM-UNRN-P1/uatu/releases/latest/download/uatu.vsix
+#   https://github.com/INGCOM-UNRN/uatu/releases/latest/download/uatu.vsix
 #   code --install-extension uatu.vsix
 #
 # Anclas raíz: la variable de repositorio UATU_TRUST_ANCHORS (JSON con el mismo
@@ -45,7 +45,7 @@ jobs:
       - name: Clonar uatu-tools
         uses: actions/checkout@v7
         with:
-          repository: INGCOM-UNRN-P1/uatu-tools
+          repository: INGCOM-UNRN/uatu-tools
           path: .uatu-tools
 
       - name: Instalar uatu-audit (interoperabilidad)

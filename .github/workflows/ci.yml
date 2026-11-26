@@ -37,7 +37,7 @@ jobs:
       - name: Clonar uatu-tools
         uses: actions/checkout@v7
         with:
-          repository: INGCOM-UNRN-P1/uatu-tools
+          repository: INGCOM-UNRN/uatu-tools
           path: .uatu-tools
 
       - name: Instalar uatu-audit (interoperabilidad)
